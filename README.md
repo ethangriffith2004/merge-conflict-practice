@@ -23,12 +23,8 @@ Complete every step in **your copy**, not in this template.
 7. Open a pull request for `new-language-1` and merge it into `main`.
 8. Open a pull request for `new-language-2`.
 
-GitHub will report that `new-language-2` has conflicts (If you don't see the conflict warning, refresh the page after a few seconds). Both branches add different content at the same place in the file, and Git cannot automatically choose one.
+GitHub will report that `new-language-2` has conflicts since both branches add different content at the same place in the file. If you do not see the conflict warning, refresh the page after a few seconds.
 
 ## Resolving the conflict
 
-Follow the guide, starting at "Opening the Conflicting Pull Request."
-
-## Starting over
-
-If something goes wrong, delete your copy of the repository and create a new one from this template.
+Follow the guide, starting at "Opening the Conflicting Pull Request".
